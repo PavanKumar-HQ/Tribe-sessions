@@ -352,12 +352,12 @@ export function ProgramsRunning() {
                             e.stopPropagation();
                             openSessionModal(session, pIdx);
                           }}
-                          className="group relative h-44 sm:h-52 rounded-2xl overflow-hidden bg-slate-100 border border-slate-200 transition-all hover:shadow-lg"
+                          className="group relative h-44 sm:h-52 rounded-2xl overflow-hidden bg-slate-900 border border-slate-200 transition-all hover:shadow-lg"
                         >
                           <img
                             src={photo.src}
                             alt={photo.caption}
-                            className="w-full h-full object-cover group-hover:scale-108 transition-transform duration-300"
+                            className="w-full h-full object-cover object-top group-hover:scale-108 transition-transform duration-300"
                             loading="lazy"
                           />
                           <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity" />

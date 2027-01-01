@@ -40,6 +40,15 @@ const videos = [
     poster: "/photos/tribe/x-2096636688454078838-video-2-thumb.jpg",
   },
   {
+    id: "ig-tribe-reel",
+    title: "Zerodha Varsity Tribe · Instagram Reel",
+    subtitle: "2026 Highlight · @zerodhavarsity",
+    duration: "0:43",
+    resolution: "720×1280",
+    src: "/videos/ig-dgxsd1rzzjh.mp4",
+    poster: "/photos/tribe/ig-dgxsd1rzzjh.jpg",
+  },
+  {
     id: "ramagondanahalli",
     title: "Ramagondanahalli Finance Session",
     subtitle: "2026 School Finance Outreach Reel",
@@ -127,7 +136,8 @@ export function VideoShowcase() {
             Tribe Videos &amp; Highlights
           </h2>
           <p className="mt-4 text-slate-600 text-lg">
-            Plays all 5 videos in sequence—or click any video tile below to jump straight in.
+            Plays all {videos.length} videos in sequence—or click any video tile below to jump
+            straight in.
           </p>
         </motion.div>
 
@@ -230,7 +240,7 @@ export function VideoShowcase() {
         </motion.div>
 
         {/* Visible Video Tiles */}
-        <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {videos.map((v, idx) => {
             const active = idx === activeIdx;
             return (
@@ -254,7 +264,7 @@ export function VideoShowcase() {
                   <img
                     src={v.poster}
                     alt={v.title}
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/15 to-transparent" />
                   <span className="absolute top-2 left-2 rounded-full bg-black/65 px-2 py-0.5 text-[10px] font-bold text-white backdrop-blur-sm">
