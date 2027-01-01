@@ -14,6 +14,120 @@ import { X } from "lucide-react";
 
 const eventPhotos = [
   {
+    src: "/photos/tribe/x-2121572276956987657-video-1-thumb.jpg",
+    ctx: "Leading finance sessions through Varsity Tribe for school students (Nov 14, 2026).",
+    session: "Varsity Tribe Outreach · Nov 2026",
+    speaker: "Pavan Kumar",
+  },
+  {
+    src: "/photos/tribe/ig-dgxsd1rzzjh.jpg",
+    ctx: "Zerodha Varsity Tribe highlight moment from Instagram (@zerodhavarsity).",
+    session: "Varsity Tribe · 2026",
+    speaker: "Varsity Tribe",
+  },
+  {
+    src: "/photos/tribe/x-2081385409364603345-photo-1.jpg",
+    ctx: "Meeting Nithin Kamath & Karthik Rangappa — #2 on the Zerodha Varsity Tribe leaderboard (July 26, 2026).",
+    session: "Tribe Meetup · July 2026",
+    speaker: "Pavan Kumar",
+  },
+  {
+    src: "/photos/tribe/x-2054207113157836872-photo-1.jpg",
+    ctx: "Peer engagement session with Mentor For Kids students (May 12, 2026).",
+    session: "Mentor For Kids × Tribe",
+    speaker: "Pavan Kumar",
+  },
+  {
+    src: "/photos/tribe/x-2054207113157836872-photo-2.jpg",
+    ctx: "Interactive student discussions during the May 2026 Mentor For Kids session.",
+    session: "Mentor For Kids × Tribe",
+    speaker: "Pavan Kumar",
+  },
+  {
+    src: "/photos/tribe/x-2054207113157836872-photo-3.jpg",
+    ctx: "Group activities and energy in the Mentor For Kids × Varsity Tribe workshop.",
+    session: "Mentor For Kids × Tribe",
+    speaker: "Pavan Kumar",
+  },
+  {
+    src: "/photos/tribe/x-2054207113157836872-photo-4.jpg",
+    ctx: "Wrapping up the May 2026 peer engagement session with students.",
+    session: "Mentor For Kids × Tribe",
+    speaker: "Pavan Kumar",
+  },
+  {
+    src: "/photos/tribe/x-2096636688454078838-video-1-thumb.jpg",
+    ctx: "Breakfast with the Zerodha Tribe — PE, VC, finance & a finance quiz (Sep 6, 2026).",
+    session: "Breakfast with Tribe · Sep 2026",
+    speaker: "Pavan Kumar & Karthik",
+  },
+  {
+    src: "/photos/tribe/tribe-mega-nithin-karthik.jpg",
+    ctx: "Zerodha Varsity Tribe mega meetup with Nithin Kamath and Karthik Rangappa.",
+    session: "Tribe Mega Meetup · 2026",
+    speaker: "Varsity Tribe",
+  },
+  {
+    src: "/photos/tribe/zvt-premier-league.jpg",
+    ctx: "Zerodha Varsity Tribe Premier League (ZVT) — cricket night under the lights.",
+    session: "ZVT Premier League · 2026",
+    speaker: "Varsity Tribe",
+  },
+  {
+    src: "/photos/tribe/tribe-turf-karthik.jpg",
+    ctx: "Tribe community hangout on the turf with Karthik Rangappa and members.",
+    session: "Tribe Turf Meetup · 2026",
+    speaker: "Varsity Tribe",
+  },
+  {
+    src: "/photos/tribe/tribe-school-outreach.jpg",
+    ctx: "Tribe school outreach — India's First Student-Led Finance Community in classrooms.",
+    session: "Tribe School Outreach · 2026",
+    speaker: "Varsity Tribe",
+  },
+  {
+    src: "/photos/tribe/tribe-cafe-meetup.jpg",
+    ctx: "Tribe cafe meetup with members and mentors.",
+    session: "Tribe Cafe Meetup · 2026",
+    speaker: "Varsity Tribe",
+  },
+  {
+    src: "/photos/tribe/tribe-discussion-meetup.jpg",
+    ctx: "Tribe interactive discussion session — powered by curiosity, driven by community.",
+    session: "Tribe Open Discussion · 2026",
+    speaker: "Varsity Tribe",
+  },
+  {
+    src: "/photos/tribe/tribe-workshop-cohort.jpg",
+    ctx: "Tribe cohort workshop and peer-led learning group.",
+    session: "Tribe Workshop · 2026",
+    speaker: "Varsity Tribe",
+  },
+  {
+    src: "/photos/tribe/tribe-event-nithin-karthik.jpg",
+    ctx: "Zerodha Varsity Tribe meetup with Nithin Kamath and Karthik Rangappa.",
+    session: "Tribe Meetup · 2026",
+    speaker: "Varsity Tribe",
+  },
+  {
+    src: "/photos/tribe/tribe-hongirana-team.jpg",
+    ctx: "Pavan Kumar and the Tribe × Mentors for Kids team at Hongirana School of Excellence.",
+    session: "Hongirana Outreach · July 2026",
+    speaker: "Pavan Kumar & Team",
+  },
+  {
+    src: "/photos/tribe/tribe-varsity-quiz.jpg",
+    ctx: "Raghav Chakravarthy hosting a high-energy Zerodha Varsity Quiz round.",
+    session: "Varsity Quiz · 2026",
+    speaker: "Raghav Chakravarthy",
+  },
+  {
+    src: "/photos/tribe/tribe-yt-short.jpg",
+    ctx: "Zerodha Varsity Tribe — young people curious about everything related to money.",
+    session: "Tribe Community · 2026",
+    speaker: "Varsity Tribe",
+  },
+  {
     src: "/photos/afan/WhatsApp Image 2026-10-31 at 19.41.49.webp",
     ctx: "Intro to Tribe and Finance with Afan.",
     session: "Session 1: Intro to Tribe and Finance",
@@ -81,9 +195,9 @@ const eventPhotos = [
   },
 ].map((item, i) => ({ ...item, id: i }));
 
-const row1 = [eventPhotos[0], eventPhotos[1], eventPhotos[2], eventPhotos[3], eventPhotos[4]];
-const row2 = [eventPhotos[5], eventPhotos[6], eventPhotos[7], eventPhotos[8]];
-const row3 = [eventPhotos[9], eventPhotos[10], eventPhotos[0], eventPhotos[5], eventPhotos[7]];
+const row1 = eventPhotos.slice(0, 9);
+const row2 = eventPhotos.slice(9, 19);
+const row3 = eventPhotos.slice(19, 28);
 
 function Marquee({
   data,
@@ -126,7 +240,7 @@ function Marquee({
           <button
             key={`${item.id}-${idx}`}
             onClick={() => onOpen(item)}
-            className="group relative h-48 w-72 sm:h-64 sm:w-96 shrink-0 overflow-hidden rounded-2xl bg-muted text-left transition-transform duration-500 hover:scale-[1.02] shadow-sm hover:shadow-md"
+            className="group relative h-64 w-96 sm:h-80 sm:w-[30rem] shrink-0 overflow-hidden rounded-2xl bg-muted text-left transition-transform duration-500 hover:scale-[1.02] shadow-sm hover:shadow-md"
           >
             <img
               src={item.src}
@@ -154,14 +268,13 @@ export function Moments() {
   return (
     <section className="relative overflow-hidden py-24 sm:py-36 bg-background">
       <div className="mx-auto max-w-7xl px-6 mb-12 text-center">
-        <p className="text-sm font-bold uppercase tracking-[0.25em] text-sky mb-2">
-          Event Gallery
-        </p>
+        <p className="text-sm font-bold uppercase tracking-[0.25em] text-sky mb-2">Event Gallery</p>
         <h2 className="font-display text-4xl font-bold tracking-tight text-navy sm:text-6xl">
           Captured in the Classroom
         </h2>
         <p className="mt-4 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto">
-          Snapshots of intense collaboration, breakthrough insights, and enthusiastic student participation during our school sessions.
+          Snapshots of intense collaboration, breakthrough insights, and enthusiastic student
+          participation during our school sessions.
         </p>
         <p className="mt-2 text-xs font-semibold uppercase tracking-widest text-slate-400">
           Photo coverage: Sessions 1 to 4 (Afan, Jeevan & Chirag)

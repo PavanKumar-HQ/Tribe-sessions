@@ -5,8 +5,8 @@ export function FinalChapter() {
     <section className="relative overflow-hidden bg-darkbg py-32 sm:py-48">
       <div className="mx-auto max-w-5xl px-6 text-center">
         {[
-          { t: "We came together for the sessions.", d: 0 },
-          { t: "We left with financial ideas that will last a lifetime.", d: 0.3 },
+          { t: "We passed 2026 with curiosity, community, and 18 unforgettable events.", d: 0 },
+          { t: "Happy New Year 2027 — let's build smarter financial futures together.", d: 0.3 },
         ].map((line) => (
           <motion.h2
             key={line.t}
@@ -28,19 +28,21 @@ export function FinalChapter() {
           className="mt-20 border-t border-border pt-8 text-center flex flex-col items-center"
         >
           <div className="font-display text-xl sm:text-2xl font-bold tracking-widest text-navy uppercase">
-            10 SESSIONS ON FINANCE · EMPOWERING SCHOOLS
+            ZERODHA VARSITY TRIBE · 2026 → 2027
           </div>
 
           <p className="mt-4 text-sm text-muted-foreground">
-            A journey of curiosity, interactive learning, and practical financial confidence.
+            65 Members · 18 Events · 600+ Students Reached · Welcome 2027.
           </p>
 
           <div className="mt-12 flex flex-wrap justify-center gap-3">
             {[
-              "/photos/afan/package.webp",
-              "/photos/chirag/Pasted 31-10-2026 at 20.44.57.webp",
-              "/photos/jeevan/WhatsApp Image 2026-10-31 at 19.41.49.webp",
-              "/photos/afan/Pasted 31-10-2026 at 20.42.09.webp"
+              "/photos/tribe/tribe-mega-nithin-karthik.jpg",
+              "/photos/tribe/zvt-premier-league.jpg",
+              "/photos/tribe/tribe-turf-karthik.jpg",
+              "/photos/tribe/tribe-school-outreach.jpg",
+              "/photos/tribe/tribe-cafe-meetup.jpg",
+              "/photos/tribe/tribe-workshop-cohort.jpg",
             ].map((img, i) => (
               <motion.div
                 key={i}
@@ -50,17 +52,21 @@ export function FinalChapter() {
                 transition={{ duration: 0.5, delay: 0.8 + i * 0.1 }}
                 className="h-20 w-32 overflow-hidden rounded-xl border border-border shadow-md"
               >
-                <img src={img} alt="Session photo" className="h-full w-full object-cover" />
+                <img
+                  src={img}
+                  alt="Varsity Tribe 2026 highlight"
+                  className="h-full w-full object-cover"
+                />
               </motion.div>
             ))}
           </div>
 
           <p className="mt-12 text-xs text-muted-foreground/60">
-            © Financial Literacy School Sessions. Built with passion for practical education.
+            © 2027 Zerodha Varsity Tribe Community Showcase. Built with passion for practical
+            financial education.
           </p>
         </motion.div>
       </div>
     </section>
   );
 }
-

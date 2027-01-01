@@ -60,20 +60,20 @@ export function Loader({ onComplete }: { onComplete: () => void }) {
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: 0.8 }}
-                  className="font-display text-2xl font-semibold tracking-[0.3em] text-navy sm:text-4xl"
+                  className="font-display text-2xl font-semibold tracking-[0.25em] text-navy sm:text-4xl"
                 >
-                  TRIBE
+                  ZERODHA VARSITY TRIBE
                 </motion.h1>
               )}
               {stage >= 2 && (
                 <motion.p
                   key="sub"
-                  className="font-display text-xl tracking-[0.4em] text-sky sm:text-2xl"
+                  className="font-display text-xl tracking-[0.3em] text-sky sm:text-2xl"
                   initial={{ opacity: 0, y: 14 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5 }}
                 >
-                  FINANCIAL LITERACY SESSIONS
+                  2026 IN REVIEW · HELLO 2027
                 </motion.p>
               )}
             </AnimatePresence>

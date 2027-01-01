@@ -36,9 +36,9 @@ export function Impact() {
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-yellow/5 to-transparent" />
       <div className="relative mx-auto max-w-7xl px-6">
         <div className="text-center">
-          <p className="text-sm uppercase tracking-[0.3em] text-yellow">Section 09</p>
+          <p className="text-sm uppercase tracking-[0.3em] text-yellow">2026 Milestone Ledger</p>
           <h2 className="mt-4 font-display text-4xl font-bold sm:text-6xl text-foreground">
-            The <span className="text-yellow">impact</span>
+            Our 2026 <span className="text-yellow">impact</span>
           </h2>
         </div>
 

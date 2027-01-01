@@ -14,17 +14,19 @@ import { OurMission } from "@/components/sections/OurMission";
 import { WhyParticipating } from "@/components/sections/WhyParticipating";
 import { ProblemsSolving } from "@/components/sections/ProblemsSolving";
 import { ProgramsRunning } from "@/components/sections/ProgramsRunning";
+import { VideoShowcase } from "@/components/sections/VideoShowcase";
+import { Timeline } from "@/components/sections/Timeline";
 import { Conclusion } from "@/components/sections/Conclusion";
 import { MotivateJoin } from "@/components/sections/MotivateJoin";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Financial Literacy School Sessions — 10 Sessions on Finance" },
+      { title: "Zerodha Varsity Tribe — 2026 in Review & Hello 2027" },
       {
         name: "description",
         content:
-          "10 interactive finance sessions for school students. Demystifying money, investing, insurance, and financial decision-making.",
+          "Happy New Year 2027! Celebrating Zerodha Varsity Tribe's 2026 journey—18 events, 65 members, 600+ students reached, school outreach, and community meetups.",
       },
     ],
   }),
@@ -84,10 +86,12 @@ function Index() {
           <ProgramsRunning />
         </div>
 
-        {/* Event Photos Gallery */}
+        {/* Event Photos Gallery & Highlight Video */}
         <Moments />
+        <VideoShowcase />
 
-        {/* Student Voices & Impact */}
+        {/* 2026 to 2027 Timeline & Impact */}
+        <Timeline />
         <StudentVoices />
         <Impact />
         <ImpactCreated />

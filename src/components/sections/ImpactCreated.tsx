@@ -12,24 +12,28 @@ export function ImpactCreated() {
             transition={{ duration: 0.8 }}
           >
             <p className="text-sm font-semibold uppercase tracking-widest text-sky">
-              Student Engagement
+              2026 Community Reach
             </p>
             <h2 className="mt-4 font-display text-4xl font-bold text-navy sm:text-5xl">
               From Hesitation to Financial Clarity
             </h2>
             <p className="mt-6 text-lg text-slate-600 leading-relaxed">
-              When sessions began, questions were cautious. Within minutes of introducing relatable scenarios—from pocket money allocations to credit card interest traps and digital scams—the classroom transformed into an active, high-energy forum of curious minds.
+              Throughout 2026, whether in Tribe member-led meetups, Hongirana School sessions with
+              Pavan &amp; Komal, or our 10-part school series, cautious questions turned into lively
+              debates on budgeting, compounding, credit traps, and entrepreneurship.
             </p>
             <div className="mt-8 grid grid-cols-2 gap-6">
               <div className="p-5 rounded-2xl bg-sky/5 border border-sky/10">
-                <span className="font-display text-3xl font-bold text-sky">10</span>
-                <p className="text-sm font-semibold text-navy mt-1">Core Topics</p>
-                <p className="text-xs text-slate-500 mt-1">Covering budgeting to VC</p>
+                <span className="font-display text-3xl font-bold text-sky">18</span>
+                <p className="text-sm font-semibold text-navy mt-1">Tribe Events in 2026</p>
+                <p className="text-xs text-slate-500 mt-1">
+                  Meetups, workshops &amp; school sessions
+                </p>
               </div>
               <div className="p-5 rounded-2xl bg-coral/5 border border-coral/10">
-                <span className="font-display text-3xl font-bold text-coral">100%</span>
-                <p className="text-sm font-semibold text-navy mt-1">Real Scenarios</p>
-                <p className="text-xs text-slate-500 mt-1">No dry textbook jargon</p>
+                <span className="font-display text-3xl font-bold text-coral">600+</span>
+                <p className="text-sm font-semibold text-navy mt-1">Students Reached</p>
+                <p className="text-xs text-slate-500 mt-1">Ready for 2027</p>
               </div>
             </div>
           </motion.div>

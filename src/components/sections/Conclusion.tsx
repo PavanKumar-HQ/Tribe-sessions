@@ -2,11 +2,11 @@ import { motion } from "motion/react";
 
 const pastEngagements = [
   {
-    title: "Intro to Tribe & Finance",
-    speaker: "Afan",
+    title: "Varsity Tribe Community & Meetups",
+    speaker: "Nithin Kamath, Karthik Rangappa & Tribe",
     summary:
-      "Kicking off with financial fundamentals, debunking myths, and setting an open, welcoming foundation for school learners.",
-    image: "/photos/afan/WhatsApp Image 2026-10-31 at 19.41.52.webp",
+      "Member-led sessions, writing workshops, and offline meetups connecting 65 Tribe members and 600+ students across 2026.",
+    image: "/photos/tribe/tribe-event-nithin-karthik.jpg",
   },
   {
     title: "Smart Budgeting & Digital Payments",
@@ -41,7 +41,8 @@ export function Conclusion() {
             Interactive Classroom Moments
           </h3>
           <p className="text-slate-600 mb-8">
-            Glimpses into the live discussions, student queries, and practical workshops conducted in the school.
+            Glimpses into the live discussions, student queries, and practical workshops conducted
+            in the school.
           </p>
         </motion.div>
       </div>
@@ -72,9 +73,7 @@ export function Conclusion() {
                 <h4 className="font-display text-2xl font-bold text-navy mb-3 group-hover:text-sky transition-colors">
                   {eng.title}
                 </h4>
-                <p className="text-slate-600 leading-relaxed mb-6 font-light">
-                  {eng.summary}
-                </p>
+                <p className="text-slate-600 leading-relaxed mb-6 font-light">{eng.summary}</p>
               </div>
             </div>
           </motion.div>

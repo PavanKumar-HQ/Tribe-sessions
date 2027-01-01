@@ -30,6 +30,72 @@ export type SessionPlan = {
 
 export const sessionsList: SessionPlan[] = [
   {
+    number: 0,
+    title: "2026 Tribe Meetups, Workshops & Hongirana Outreach",
+    speaker: "Varsity Tribe · Pavan & Komal · Shreya & Ranjani",
+    desc: "Across 2026, 65 Varsity Tribe members ran 18 events reaching 600+ students—from member-led sessions, writing workshops, and meetups with Nithin Kamath & Karthik Rangappa to July 2026 school outreach at Hongirana School of Excellence.",
+    hasPhotos: true,
+    photoCount: 13,
+    allPhotos: [
+      {
+        src: "/photos/tribe/ig-dgxsd1rzzjh.jpg",
+        caption: "Zerodha Varsity Tribe highlight moment from Instagram.",
+      },
+      {
+        src: "/photos/tribe/tribe-hongirana-team.jpg",
+        caption:
+          "Pavan Kumar and the Tribe × Mentors for Kids team at Hongirana School of Excellence.",
+      },
+      {
+        src: "/photos/tribe/tribe-mega-nithin-karthik.jpg",
+        caption: "Zerodha Varsity Tribe mega meetup with Nithin Kamath and Karthik Rangappa.",
+      },
+      {
+        src: "/photos/tribe/zvt-premier-league.jpg",
+        caption: "Zerodha Varsity Tribe Premier League (ZVT) — cricket night with Tribe members.",
+      },
+      {
+        src: "/photos/tribe/tribe-turf-karthik.jpg",
+        caption: "Tribe community hangout on the turf with Karthik Rangappa.",
+      },
+      {
+        src: "/photos/tribe/tribe-school-outreach.jpg",
+        caption: "Tribe school outreach — India's First Student-Led Finance Community.",
+      },
+      {
+        src: "/photos/tribe/tribe-cafe-meetup.jpg",
+        caption: "Tribe cafe meetup with members and mentors.",
+      },
+      {
+        src: "/photos/tribe/tribe-discussion-meetup.jpg",
+        caption:
+          "Tribe interactive discussion session — powered by curiosity, driven by community.",
+      },
+      {
+        src: "/photos/tribe/tribe-workshop-cohort.jpg",
+        caption: "Tribe cohort workshop and peer-led learning group.",
+      },
+      {
+        src: "/photos/tribe/tribe-event-nithin-karthik.jpg",
+        caption: "Zerodha Varsity Tribe event with Nithin Kamath and Karthik Rangappa.",
+      },
+      {
+        src: "/photos/tribe/tribe-cover.jpg",
+        caption: "Tribe members and students collaborating at a 2026 community session.",
+      },
+      {
+        src: "/photos/tribe/tribe-varsity-quiz.jpg",
+        caption: "Raghav Chakravarthy hosting a Zerodha Varsity Quiz edition.",
+      },
+      {
+        src: "/photos/tribe/tribe-yt-short.jpg",
+        caption: "Zerodha Varsity Tribe: young people curious about everything related to money.",
+      },
+    ],
+    icon: Compass,
+    accent: "lavender",
+  },
+  {
     number: 1,
     title: "Intro to Tribe & Finance",
     speaker: "Afan",
@@ -198,7 +264,7 @@ export function ProgramsRunning() {
     e.stopPropagation();
     if (activeSession) {
       setActivePhotoIdx(
-        (prev) => (prev - 1 + activeSession.allPhotos.length) % activeSession.allPhotos.length
+        (prev) => (prev - 1 + activeSession.allPhotos.length) % activeSession.allPhotos.length,
       );
     }
   };
@@ -207,103 +273,102 @@ export function ProgramsRunning() {
     <section className="relative py-24 px-6 md:px-12 max-w-7xl mx-auto">
       <div className="text-center max-w-3xl mx-auto mb-16">
         <span className="text-navy text-xs font-bold tracking-widest uppercase mb-3 inline-block px-4 py-1.5 rounded-full bg-sky/10 text-sky">
-          Curriculum & Classroom Sessions
+          2026 Activities &amp; Curriculum
         </span>
         <h3 className="font-display text-4xl md:text-5xl font-bold text-navy mb-4">
-          The 10 School Sessions
+          Everything We Ran in 2026
         </h3>
         <p className="text-slate-600">
-          Structured by mentors to give school students an end-to-end foundation in personal money management and markets.
+          From Zerodha Varsity Tribe meetups and Hongirana School outreach to our 10-session
+          classroom curriculum.
         </p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
-        {sessionsList.map((session, idx) => {
-          const Icon = session.icon;
-          return (
-            <motion.div
-              key={session.number}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: (idx % 2) * 0.1, duration: 0.5 }}
-              whileHover={{ y: -4 }}
-              className={`p-8 rounded-3xl bg-white border border-slate-100 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between ${
-                session.hasPhotos ? "cursor-pointer" : ""
-              }`}
-              onClick={() => session.hasPhotos && openSessionModal(session, 0)}
-            >
-              <div>
-                <div className="flex items-center justify-between mb-4">
-                  <div className="flex items-center gap-3">
-                    <div className="p-3 bg-sky/10 text-sky rounded-2xl">
-                      <Icon size={24} />
-                    </div>
-                    <div>
-                      <span className="text-xs font-bold text-slate-400 tracking-wider uppercase block">
-                        Session {String(session.number).padStart(2, "0")}
-                      </span>
-                      <span className="text-sm font-bold text-sky">
-                        Speaker: {session.speaker}
-                      </span>
-                    </div>
-                  </div>
-
-                  {session.hasPhotos ? (
-                    <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 shadow-sm transition-all hover:bg-emerald-100">
-                      <Image size={13} />
-                      {session.photoCount} Photos · Click to View
-                    </span>
-                  ) : (
-                    <span className="text-xs font-medium px-3 py-1 rounded-full bg-slate-50 text-slate-400 border border-slate-200">
-                      Topic Covered
-                    </span>
-                  )}
-                </div>
-
-                <h4 className="text-2xl font-bold text-navy mb-3 leading-snug">
-                  {session.title}
-                </h4>
-                <p className="text-slate-600 text-sm leading-relaxed mb-6">
-                  {session.desc}
-                </p>
-              </div>
-
-              {session.hasPhotos && session.allPhotos.length > 0 && (
-                <div className="mt-4 pt-4 border-t border-slate-100">
-                  <div className="flex items-center justify-between mb-3">
-                    <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
-                      Classroom Photos ({session.allPhotos.length})
-                    </p>
-                    <span className="text-xs font-bold text-sky">
-                      Open Lightbox →
-                    </span>
-                  </div>
-                  <div className="grid grid-cols-3 gap-2.5">
-                    {session.allPhotos.slice(0, 3).map((photo, pIdx) => (
-                      <div
-                        key={pIdx}
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          openSessionModal(session, pIdx);
-                        }}
-                        className="group relative h-20 rounded-xl overflow-hidden bg-slate-100 border border-slate-200 transition-all hover:shadow-md"
-                      >
-                        <img
-                          src={photo.src}
-                          alt={photo.caption}
-                          className="w-full h-full object-cover group-hover:scale-108 transition-transform duration-300"
-                          loading="lazy"
-                        />
-                        <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity" />
+        {sessionsList
+          .filter((s) => s.hasPhotos && s.allPhotos.length > 0)
+          .map((session, idx) => {
+            const Icon = session.icon;
+            return (
+              <motion.div
+                key={session.number}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: (idx % 2) * 0.1, duration: 0.5 }}
+                whileHover={{ y: -4 }}
+                className={`p-8 rounded-3xl bg-white border border-slate-100 shadow-sm hover:shadow-xl transition-all flex flex-col justify-between ${
+                  session.hasPhotos ? "cursor-pointer" : ""
+                }`}
+                onClick={() => session.hasPhotos && openSessionModal(session, 0)}
+              >
+                <div>
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="flex items-center gap-3">
+                      <div className="p-3 bg-sky/10 text-sky rounded-2xl">
+                        <Icon size={24} />
                       </div>
-                    ))}
+                      <div>
+                        <span className="text-xs font-bold text-slate-400 tracking-wider uppercase block">
+                          Session {String(session.number).padStart(2, "0")}
+                        </span>
+                        <span className="text-sm font-bold text-sky">
+                          Speaker: {session.speaker}
+                        </span>
+                      </div>
+                    </div>
+
+                    {session.hasPhotos ? (
+                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 shadow-sm transition-all hover:bg-emerald-100">
+                        <Image size={13} />
+                        {session.photoCount} Photos · Click to View
+                      </span>
+                    ) : (
+                      <span className="text-xs font-medium px-3 py-1 rounded-full bg-slate-50 text-slate-400 border border-slate-200">
+                        Topic Covered
+                      </span>
+                    )}
                   </div>
+
+                  <h4 className="text-2xl font-bold text-navy mb-3 leading-snug">
+                    {session.title}
+                  </h4>
+                  <p className="text-slate-600 text-sm leading-relaxed mb-6">{session.desc}</p>
                 </div>
-              )}
-            </motion.div>
-          );
-        })}
+
+                {session.hasPhotos && session.allPhotos.length > 0 && (
+                  <div className="mt-4 pt-4 border-t border-slate-100">
+                    <div className="flex items-center justify-between mb-3">
+                      <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
+                        Classroom Photos ({session.allPhotos.length})
+                      </p>
+                      <span className="text-xs font-bold text-sky">Open Lightbox →</span>
+                    </div>
+                    <div className="grid grid-cols-2 gap-3.5">
+                      {session.allPhotos.slice(0, 4).map((photo, pIdx) => (
+                        <div
+                          key={pIdx}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            openSessionModal(session, pIdx);
+                          }}
+                          className="group relative h-44 sm:h-52 rounded-2xl overflow-hidden bg-slate-100 border border-slate-200 transition-all hover:shadow-lg"
+                        >
+                          <img
+                            src={photo.src}
+                            alt={photo.caption}
+                            className="w-full h-full object-cover group-hover:scale-108 transition-transform duration-300"
+                            loading="lazy"
+                          />
+                          <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity" />
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </motion.div>
+            );
+          })}
       </div>
 
       {/* Session Photos Modal */}
@@ -370,7 +435,8 @@ export function ProgramsRunning() {
               <div className="p-6 bg-card border-t border-border flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
                 <div>
                   <span className="text-xs font-bold text-sky uppercase tracking-wider block mb-1">
-                    Session {activeSession.number}: {activeSession.title} · Facilitator: {activeSession.speaker}
+                    Session {activeSession.number}: {activeSession.title} · Facilitator:{" "}
+                    {activeSession.speaker}
                   </span>
                   <p className="text-sm font-medium text-foreground">
                     {activeSession.allPhotos[activePhotoIdx].caption}

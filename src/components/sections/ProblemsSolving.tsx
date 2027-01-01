@@ -47,10 +47,10 @@ export function ProblemsSolving() {
         className="mb-16"
       >
         <h2 className="text-navy text-sm font-semibold tracking-widest uppercase mb-3">
-          The Challenge
+          What We Tackled in 2026
         </h2>
         <h3 className="font-display text-4xl md:text-5xl font-bold text-navy mb-4">
-          Why Financial Literacy in Schools?
+          Why the Tribe Came Together
         </h3>
       </motion.div>
 
@@ -68,12 +68,8 @@ export function ProblemsSolving() {
               <div className="w-12 h-12 bg-sky/10 rounded-2xl flex items-center justify-center mb-6 text-sky group-hover:scale-110 group-hover:bg-sky group-hover:text-white transition-all duration-300">
                 <problem.icon size={24} />
               </div>
-              <h4 className="font-display text-xl font-bold text-navy mb-3">
-                {problem.title}
-              </h4>
-              <p className="text-slate-600 leading-relaxed">
-                {problem.desc}
-              </p>
+              <h4 className="font-display text-xl font-bold text-navy mb-3">{problem.title}</h4>
+              <p className="text-slate-600 leading-relaxed">{problem.desc}</p>
             </SpotlightCard>
           </motion.div>
         ))}

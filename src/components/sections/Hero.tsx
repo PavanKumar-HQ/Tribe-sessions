@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import { motion, useScroll, useTransform } from "motion/react";
 
-const words = ["10 Interactive Sessions.", "Real Financial Education.", "For School Students."];
+const words = ["Goodbye 2026.", "65 Members · 18 Events.", "Hello 2027."];
 
 export function Hero({ loaded = true }: { loaded?: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -18,10 +18,10 @@ export function Hero({ loaded = true }: { loaded?: boolean }) {
       {/* Background with real event classroom photo in high-definition WebP */}
       <motion.div style={{ scale }} className="absolute inset-0">
         <img
-          src="/photos/afan/hero-hd.webp"
-          alt="Classroom financial literacy session"
-          width={2560}
-          height={3413}
+          src="/photos/tribe/tribe-event-nithin-karthik.jpg"
+          alt="Zerodha Varsity Tribe event with Nithin Kamath and Karthik Rangappa"
+          width={1600}
+          height={1067}
           className="h-full w-full object-cover object-center"
           loading="eager"
         />
@@ -40,7 +40,7 @@ export function Hero({ loaded = true }: { loaded?: boolean }) {
           transition={{ duration: 0.9, delay: 0.2 }}
           className="font-display text-2xl text-white/90 sm:text-4xl drop-shadow-md"
         >
-          Practical Money & Investing
+          Happy New Year 2027
         </motion.p>
         <motion.p
           initial={{ opacity: 0, y: 20 }}
@@ -48,7 +48,7 @@ export function Hero({ loaded = true }: { loaded?: boolean }) {
           transition={{ duration: 0.9, delay: 1.4 }}
           className="mt-3 font-display text-xl text-sky sm:text-3xl drop-shadow-md"
         >
-          Demystifying Finance for Young Minds
+          Zerodha Varsity Tribe · 2026 Year in Review
         </motion.p>
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
@@ -56,7 +56,11 @@ export function Hero({ loaded = true }: { loaded?: boolean }) {
             <motion.span
               key={w}
               initial={{ opacity: 0, y: 24, filter: "blur(8px)" }}
-              animate={loaded ? { opacity: 1, y: 0, filter: "blur(0px)" } : { opacity: 0, y: 24, filter: "blur(8px)" }}
+              animate={
+                loaded
+                  ? { opacity: 1, y: 0, filter: "blur(0px)" }
+                  : { opacity: 0, y: 24, filter: "blur(8px)" }
+              }
               transition={{ duration: 0.7, delay: 2.4 + i * 0.4 }}
               className="font-display text-2xl font-semibold text-white sm:text-4xl drop-shadow-lg"
             >
@@ -71,7 +75,7 @@ export function Hero({ loaded = true }: { loaded?: boolean }) {
           transition={{ duration: 1, delay: 4.4, ease: [0.22, 1, 0.36, 1] }}
           className="mt-12 flex flex-wrap items-center justify-center gap-4 sm:gap-6 font-display text-4xl font-bold tracking-tight sm:text-7xl drop-shadow-xl text-white"
         >
-          10 SESSIONS ON FINANCE
+          VARSITY TRIBE · 2027
         </motion.h1>
 
         <motion.div
@@ -80,7 +84,7 @@ export function Hero({ loaded = true }: { loaded?: boolean }) {
           transition={{ duration: 0.9, delay: 5.0, ease: [0.22, 1, 0.36, 1] }}
           className="mt-6 flex items-center justify-center gap-2 text-xs font-semibold text-white/70 tracking-[0.2em] uppercase"
         >
-          Interactive School Learning Series
+          600+ Students Reached Across 2026
         </motion.div>
       </motion.div>
 

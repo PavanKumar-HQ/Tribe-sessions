@@ -6,55 +6,62 @@ export function Timeline() {
   const [active, setActive] = useState(0);
 
   return (
-    <section className="relative overflow-hidden py-28 sm:py-40">
+    <section className="relative overflow-hidden py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6">
         <div className="text-center">
           <p className="text-sm uppercase tracking-[0.3em] text-navy/60 font-semibold">
-            Section 08
+            2026 → 2027
           </p>
           <h2 className="mt-4 font-display text-4xl font-bold sm:text-6xl text-foreground">
-            The day, hour by hour
+            Our 2026, Month by Month
           </h2>
         </div>
       </div>
 
-      <div className="scrollbar-hide mt-16 overflow-x-auto px-6 pb-6">
-        <div className="relative mx-auto flex min-w-max gap-6">
-          <div className="absolute left-0 right-0 top-7 h-px bg-gradient-to-r from-navy/0 via-navy/20 to-coral/0" />
+      <div className="scrollbar-hide mt-14 overflow-x-auto px-6 pb-6">
+        <div className="relative mx-auto flex min-w-max items-start gap-6">
+          <div className="absolute left-0 right-0 top-2 h-px bg-gradient-to-r from-navy/0 via-navy/20 to-coral/0" />
           {timeline.map((t, i) => (
             <motion.button
               key={t.id}
               onClick={() => setActive(i)}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.06 }}
-              className="relative w-64 text-left"
+              className="relative flex w-72 flex-col items-start text-left"
             >
-              <div className="flex items-center gap-3">
+              <div className="relative z-10 flex items-center gap-3">
                 <span
-                  className={`h-4 w-4 rounded-full border-2 transition-colors ${
-                    active === i ? "border-coral bg-coral" : "border-navy/40 bg-transparent"
+                  className={`h-4 w-4 shrink-0 rounded-full border-2 transition-colors ${
+                    active === i ? "border-coral bg-coral" : "border-navy/40 bg-white"
                   }`}
                 />
                 <span
-                  className={`text-sm font-semibold transition-colors ${active === i ? "text-coral" : "text-navy/70"}`}
+                  className={`text-sm font-semibold transition-colors ${
+                    active === i ? "text-coral" : "text-navy/70"
+                  }`}
                 >
                   {t.time}
                 </span>
               </div>
               <div
-                className={`mt-4 rounded-2xl border p-5 transition-colors ${
-                  active === i ? "border-coral/50 bg-card shadow-sm" : "border-border bg-card/40"
+                className={`mt-4 flex min-h-[176px] w-full flex-col justify-between rounded-2xl border p-5 transition-colors ${
+                  active === i
+                    ? "border-coral/50 bg-card shadow-md"
+                    : "border-border bg-card/60 hover:bg-card"
                 }`}
               >
-                <h3 className="font-display text-xl font-semibold">{t.title}</h3>
-                <motion.p
-                  animate={{ opacity: active === i ? 1 : 0.5, height: "auto" }}
-                  className="mt-2 text-sm text-muted-foreground"
+                <h3 className="font-display text-lg font-semibold leading-snug text-navy">
+                  {t.title}
+                </h3>
+                <p
+                  className={`mt-3 text-sm leading-relaxed transition-opacity ${
+                    active === i ? "text-slate-700 opacity-100" : "text-muted-foreground opacity-75"
+                  }`}
                 >
                   {t.description}
-                </motion.p>
+                </p>
               </div>
             </motion.button>
           ))}
