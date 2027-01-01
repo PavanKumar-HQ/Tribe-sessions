@@ -4,7 +4,6 @@ import { Loader } from "@/components/tribe/Loader";
 import { ScrollProgress } from "@/components/tribe/ScrollProgress";
 import { Hero } from "@/components/sections/Hero";
 import { Moments } from "@/components/sections/Moments";
-import { StudentVoices } from "@/components/sections/StudentVoices";
 import { Impact } from "@/components/sections/Impact";
 import { ImpactCreated } from "@/components/sections/ImpactCreated";
 import { BehindScenes } from "@/components/sections/BehindScenes";
@@ -92,7 +91,6 @@ function Index() {
 
         {/* 2026 to 2027 Timeline & Impact */}
         <Timeline />
-        <StudentVoices />
         <Impact />
         <ImpactCreated />
         <BehindScenes />
