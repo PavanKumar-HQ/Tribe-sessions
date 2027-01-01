@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Loader } from "@/components/tribe/Loader";
+import { MusicPlayer } from "@/components/tribe/MusicPlayer";
 import { ScrollProgress } from "@/components/tribe/ScrollProgress";
 import { Hero } from "@/components/sections/Hero";
 import { Moments } from "@/components/sections/Moments";
@@ -67,6 +68,7 @@ function Index() {
       <AnimatedBackground />
 
       {!loaded && <Loader onComplete={() => setLoaded(true)} />}
+      <MusicPlayer ready={loaded} />
       <ScrollProgress />
 
       <div className="relative z-10">
