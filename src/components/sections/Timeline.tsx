@@ -46,9 +46,9 @@ export function Timeline() {
                 </span>
               </div>
               <div
-                className={`mt-4 flex min-h-[176px] w-full flex-col justify-between rounded-2xl border p-5 transition-colors ${
+                className={`mt-4 flex h-[200px] w-full flex-col justify-start gap-3 rounded-2xl border p-5 transition-all ${
                   active === i
-                    ? "border-coral/50 bg-card shadow-md"
+                    ? "border-coral/50 bg-card shadow-md -translate-y-1"
                     : "border-border bg-card/60 hover:bg-card"
                 }`}
               >
